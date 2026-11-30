@@ -13,8 +13,9 @@ Windows 桌面工具箱：十余个内置工具插件涵盖计算、换算、时
 | 系统 | 下载 | 说明 |
 |---|---|---|
 | Windows 10/11（x64） | `Tessera-版本-windows-x64.zip` | 免安装，解压后运行 `toolbox_host.exe` |
+| 浏览器 | [在线使用](https://cyamz.top/tessera/online/) | 与桌面共用 Flutter 源码，按浏览器能力开放工具 |
 
-每个版本附 `SHA256SUMS.txt` 校验文件。
+每个版本附 `SHA256SUMS.txt` 校验文件。`Tessera-版本-web.zip` 用于静态托管，普通用户直接访问在线入口即可。
 
 ## 主要能力
 
